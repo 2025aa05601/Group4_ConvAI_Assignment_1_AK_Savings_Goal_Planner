@@ -22,7 +22,6 @@ flowchart TD
     subgraph UI["Presentation Layer: Streamlit"]
         CHAT["💬 Conversational Chat"]
         DASH["📊 Savings Dashboard"]
-        SIDE["📋 Savings Sidebar"]
     end
 
     subgraph CORE["Application Layer: core.py"]
@@ -50,7 +49,6 @@ flowchart TD
     RESP --> CHAT
     CHAT <--> HIST
     PLAN --> DASH
-    PLAN --> SIDE
 ```
 **Architecture Explanation**  
 | Component	| Responsibility |
